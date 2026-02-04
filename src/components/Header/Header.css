@@ -1,0 +1,16 @@
+.header {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.header__container {
+  width: min(1000px, 92%);
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
