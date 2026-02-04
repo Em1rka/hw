@@ -11,13 +11,13 @@
   box-shadow: 0 6px 20px rgba(16, 24, 40, 0.08);
 }
 
-.post-card__title {
+.post-card_title {
   margin: 0 0 10px;
   font-size: 18px;
   text-transform: capitalize;
 }
 
-.post-card__body {
+.post-card_body {
   margin: 0;
   color: #4f5868;
   line-height: 1.4;

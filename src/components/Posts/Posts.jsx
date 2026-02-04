@@ -59,17 +59,17 @@ function Posts() {
   }, []);
 
   if (loading) {
-    return <p className="posts__status">Загрузка постов...</p>;
+    return <p className="posts_status">Загрузка постов...</p>;
   }
 
   if (error) {
-    return <p className="posts__status posts__status_error">{error}</p>;
+    return <p className="posts_status posts_status_error">{error}</p>;
   }
 
   return (
     <section className="posts">
-      <h2 className="posts__title">Турниры CS2 2025-2026</h2>
-      <div className="posts__list">
+      <h2 className="posts_title">Турниры CS2 2025-2026</h2>
+      <div className="posts_list">
         {posts.map((post) => (
           <PostCard key={post.id} title={post.title} body={post.body} />
         ))}

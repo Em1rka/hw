@@ -4,13 +4,13 @@
   background-color: #fff;
 }
 
-.footer__container {
+.footer_container {
   width: min(1000px, 92%);
   margin: 0 auto;
   padding: 14px 0;
 }
 
-.footer__text {
+.footer_text {
   margin: 0;
   color: #5f6775;
   font-size: 14px;

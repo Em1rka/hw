@@ -3,13 +3,13 @@
   color: #fff;
 }
 
-.header__container {
+.header_container {
   width: min(1000px, 92%);
   margin: 0 auto;
   padding: 20px 0;
 }
 
-.header__title {
+.header_title {
   margin: 0;
   font-size: 28px;
   font-weight: 700;
